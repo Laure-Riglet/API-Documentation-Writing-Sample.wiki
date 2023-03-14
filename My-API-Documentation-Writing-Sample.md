@@ -35,3 +35,32 @@ You can use the balance request to find out what amount is available on a credit
 Endpoint for this functionnality:
 
 `{{baseUrl}}/v1/balance`
+
+Responses will return standard code.
+
+Code `200: OK`
+
+```
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}
+```

@@ -40,7 +40,7 @@ Responses will return standard code.
 
 Code `200: OK`
 
-```
+```json
 {
     "object": "balance",
     "available": [
@@ -64,3 +64,22 @@ Code `200: OK`
     ]
 }
 ```
+
+Code `400: Bad Request`
+
+```json
+{
+    "error": {
+        "code": "parameter_unknown",
+        "doc_url": "https://stripe.com/docs/error-codes/parameter-unknown",
+        "message": "Received unknown parameter: parameter1",
+        "param": "parameter1",
+        "request_log_url": "https://dashboard.stripe.com/test/logs/req_AfJ57XfZWRgyUK?t=1678805227",
+        "type": "invalid_request_error"
+    }
+}
+```
+
+#### Parameters
+
+parameter1 - this is when you should use it; type; optional/required; do we have predixed values, enter an example
